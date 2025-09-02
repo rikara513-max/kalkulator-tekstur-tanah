@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Tekstur Tanah - Rika TEP25</title>
+    <meta name="description" content="Kalkulator online untuk menentukan tekstur tanah berdasarkan persentase pasir, debu, dan lempung. Alat bantu praktis untuk mahasiswa pertanian dan peneliti.">
+    <meta name="keywords" content="kalkulator tanah, tekstur tanah, pasir, debu, lempung, pertanian, soil texture, TEP25, Rika">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Kalkulator Tekstur Tanah</h1>
+        
+        <div class="calculator-box">
+            <p class="instruction">Silahkan masukkan angka persentase setiap elemen.</p>
+            <div class="input-group">
+                <label for="sand">Pasir (%):</label>
+                <input type="number" id="sand" step="0.1" min="0" max="100">
+            </div>
+            <div class="input-group">
+                <label for="silt">Debu (%):</label>
+                <input type="number" id="silt" step="0.1" min="0" max="100">
+            </div>
+            <div class="input-group">
+                <label for="clay">Lempung (%):</label>
+                <input type="number" id="clay" step="0.1" min="0" max="100">
+            </div>
+            <div class="button-group">
+                <button onclick="hitungTeksturTanah()">Hitung</button>
+                <button onclick="resetTanah()">Reset</button>
+            </div>
+            <div class="result" id="hasilTanah"></div>
+        </div>
+
+        <div class="chart-box">
+            <h2 class="sub-heading">Diagram Segitiga Tekstur Tanah Interaktif</h2>
+            <p>Titik Anda akan muncul di dalam diagram ini.</p>
+            <canvas id="soilCanvas" width="500" height="433"></canvas>
+            <p class="disclaimer">Titik mungkin tidak sesuai, silahkan tarik garis secara manual pada diagram.</p>
+        </div>
+    </div>
+    
+    <footer>
+        <p>Made by rika tep25</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

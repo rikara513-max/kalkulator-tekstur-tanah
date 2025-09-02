@@ -1,0 +1,141 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e6f2e6;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: #fff;
+    padding: 2.5em;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    max-width: 550px;
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+}
+
+h1 {
+    color: #2e8b57;
+    text-align: center;
+    margin-bottom: 1em;
+}
+
+h2.sub-heading {
+    color: #2e8b57;
+    text-align: center;
+    margin-top: 2em;
+}
+
+.calculator-box {
+    border: 1px solid #c8e6c9;
+    background-color: #f1f8f1;
+    border-radius: 8px;
+    padding: 1.5em;
+}
+
+.instruction {
+    text-align: center;
+    color: #333;
+    font-weight: bold;
+    font-style: italic;
+    margin-bottom: 1.5em;
+}
+
+.input-group {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1em;
+}
+
+label {
+    flex: 1;
+    font-weight: bold;
+    color: #555;
+}
+
+input[type="number"] {
+    flex: 2;
+    padding: 0.7em;
+    border: 1px solid #81c784;
+    border-radius: 5px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+input[type="number"]:focus {
+    border-color: #2e8b57;
+}
+
+.button-group {
+    display: flex;
+    gap: 1em;
+    justify-content: flex-end;
+    margin-top: 1.5em;
+}
+
+button {
+    padding: 0.8em 1.5em;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s;
+    background-color: #4caf50;
+    color: #fff;
+}
+
+button:hover {
+    background-color: #2e8b57;
+}
+
+button:nth-child(2) {
+    background-color: #a5d6a7;
+}
+
+button:nth-child(2):hover {
+    background-color: #81c784;
+}
+
+.result {
+    margin-top: 1.5em;
+    font-size: 1.1em;
+    font-weight: bold;
+    text-align: center;
+    color: #2e8b57;
+}
+
+.chart-box {
+    text-align: center;
+    margin-top: 2em;
+}
+
+#soilCanvas {
+    border: 1px solid #ccc;
+    background-color: #fff;
+}
+
+.disclaimer {
+    color: #dc3545;
+    font-weight: bold;
+    margin-top: 1.5em;
+    font-style: italic;
+}
+
+footer {
+    margin-top: 20px;
+    text-align: center;
+    width: 100%;
+}
+
+footer p {
+    font-style: italic;
+    font-size: 0.8em;
+    color: #888;
+}
